@@ -18,9 +18,9 @@
 ---
 
 ## 📂 Projects
-- Music Player  
+- Smart-Restaurant-Management
 - criminal dashboard board
-- student management system 
+- Perpexity-AI -Chatbot
 
 ---
 
